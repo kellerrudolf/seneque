@@ -1,0 +1,128 @@
+# Sénèque, Lettres à Lucilius — le sujet de chaque lettre
+
+Pour choisir la bonne lettre, puis ouvrir `lettre-NNN.md`.
+
+- Lettre 1 : Sur l’emploi du temps.
+- Lettre 2 : Des voyages et de la lecture.
+- Lettre 3 : Du choix des amis.
+- Lettre 4 : Sur la crainte de la mort.
+- Lettre 5 : De la philosophie d’ostentation et de la vraie philosophie. La crainte et l’espérance.
+- Lettre 6 : De la véritable amitié.
+- Lettre 7 : Fuir la foule. Cruauté des spectacles de gladiateurs.
+- Lettre 8 : Travail du sage sur lui-même. Mépris des biens extérieurs.
+- Lettre 9 : Pourquoi le sage se fait des amis.
+- Lettre 10 : Utilité de la retraite. Vœux et prières des hommes.
+- Lettre 11 : Ce que peut la sagesse contre les défauts naturels. Il faut se choisir des modèles.
+- Lettre 12 : Avantages de la vieillesse. – Sur la mort volontaire.
+- Lettre 13 : Sur la force d’âme qui convient au sage. – Ne pas trop craindre l’avenir.
+- Lettre 14 : Jusqu’à quel point il faut soigner le corps.
+- Lettre 15 : Des exercices du corps. – De la modération dans les désirs.
+- Lettre 16 : Utilité de la philosophie. – La nature et l’opinion.
+- Lettre 17 : Tout quitter pour la philosophie. — Avantages de la pauvreté.
+- Lettre 18 : Les Saturnales à Rome. – Frugalité du sage.
+- Lettre 19 : Quitter les hauts emplois pour le repos.
+- Lettre 20 : Même sujet. – Inconstance des hommes.
+- Lettre 21 : Vraie gloire du philosophe. – Éloge d’Épicure.
+- Lettre 22 : Manière de donner les conseils. — Quitter les affaires. — Peur de la mort.
+- Lettre 23 : La philosophie, source des véritables jouissances.
+- Lettre 24 : Craintes de l’avenir et de la mort. – Suicides par dégoût de la vie.
+- Lettre 25 : Dangers de la solitude. — Se choisir un modèle de vie.
+- Lettre 26 : Éloge de la vieillesse.
+- Lettre 27 : Il n’est de bonheur que dans la vertu. – Ridicules de Sabinus.
+- Lettre 28 : Inutilité des voyages pour guérir l’esprit.
+- Lettre 29 : Des avis indiscrets. — Que le sage plaise à lui-même, non à la foule.
+- Lettre 30 : Attendre la mort de pied ferme, à l’exemple de Bassus.
+- Lettre 31 : Dédaigner les vœux même de nos amis et l’opinion du vulgaire.
+- Lettre 32 : Compléter sa vie avant de mourir.
+- Lettre 33 : Sur les sentences des philosophes. Penser à son tour par soi-même.
+- Lettre 34 : Encouragements à Lucilius.
+- Lettre 35 : Il n’y a d’amitié qu’entre les gens de bien.
+- Lettre 36 : Avantages du repos. – Dédaigner les vœux du vulgaire. Mépriser la mort.
+- Lettre 37 : Le serment de l’homme vertueux comparé à celui du gladiateur.
+- Lettre 38 : Les courts préceptes de la philosophie préférables aux longs discours.
+- Lettre 39 : Aimer mieux la médiocrité que l’excès.
+- Lettre 40 : Le vrai philosophe parle autrement que le rhéteur.
+- Lettre 41 : Dieu réside dans l’homme de bien. – Vraie supériorité de l’homme.
+- Lettre 42 : Rareté des gens de bien. – Vices cachés sous l’impuissance. Ce qui est gratuit coûte souvent bien cher.
+- Lettre 43 : Vivre comme si l’on était sous les yeux de tous. – La conscience.
+- Lettre 44 : La vraie noblesse est dans la philosophie.
+- Lettre 45 : Sur les subtilités de l’école.
+- Lettre 46 : Éloge d’un ouvrage de Lucilius.
+- Lettre 47 : Qu’il faut traiter humainement ses esclaves.
+- Lettre 48 : Que tout soit commun entre amis. Futilité de la dialectique.
+- Lettre 49 : La vie est courte. Ne point la dépenser en futilités sophistiques.
+- Lettre 50 : Que peu d’hommes connaissent leurs défauts.
+- Lettre 51 : Les bains de Baïes. Leurs dangers, même pour le sage.
+- Lettre 52 : Sages et philosophes de divers ordres.
+- Lettre 53 : Des maladies de l’âme. La philosophie veut l’homme tout entier.
+- Lettre 54 : Sénèque attaqué de l’asthme. Préparation à la mort.
+- Lettre 55 : Description de la maison de Vatia. L’apathie ; le vrai repos.
+- Lettre 56 : Bruits divers d’un bain public. Le sage peut étudier même au sein du tumulte.
+- Lettre 57 : La grotte de Naples. Faiblesses naturelles que la raison ne saurait vaincre.
+- Lettre 58 : De la division des êtres selon Platon. La tempérance, le suicide.
+- Lettre 59 : Leçons de style. La flatterie. Vraies et fausses joies.
+- Lettre 60 : Vœux imprévoyants. Avidité des hommes.
+- Lettre 61 : Se corriger, se soumettre à la nécessité.
+- Lettre 62 : Même au sein des affaires on peut étudier.
+- Lettre 63 : Ne point s’affliger sans mesure de la perte de ses amis.
+- Lettre 64 : Éloge du philosophe Q. Sextius. Respect dû aux anciens, instituteurs de l’humanité.
+- Lettre 65 : Opinions de Platon, d’Aristote et des stoïciens sur la cause première.
+- Lettre 66 : Que tous les biens sont égaux et toutes les vertus égales.
+- Lettre 67 : Que tout ce qui est bien est désirable. – Patience dans les tourments.
+- Lettre 68 : La retraite : n’en point faire vanité.
+- Lettre 69 : Que les fréquents voyages sont un obstacle à la sagesse.
+- Lettre 70 : Du suicide. Quand peut-on y recourir ? Exemples mémorables.
+- Lettre 71 : Qu’il n’y a de bien que ce qui est honnête. Différents degrés de sagesse.
+- Lettre 72 : Tout abandonner pour embrasser la sagesse.
+- Lettre 73 : Que les philosophes ne sont ni des séditieux ni de mauvais citoyens. Jupiter et l’homme de bien.
+- Lettre 74 : Qu’il n’y a de bien que ce qui est honnête.
+- Lettre 75 : Écrire simplement et comme on pense. Affections et maladies de l’âme. Trois classes d’aspirants à la sagesse.
+- Lettre 76 : Sénèque, quoique vieux, prend encore des leçons. Il prouve de nouveau que l’honnête est le seul bien. N’estimer dans l’homme que son âme.
+- Lettre 77 : La flotte d’Alexandrie. Mort volontaire de Marcellus. Juger d’une vie par son dénouement.
+- Lettre 78 : Le mépris de la mort, remède à tous les maux. L’opinion, mesure des biens et des maux.
+- Lettre 79 : Scylla, Charybde, l’Etna. La gloire est l’ombre de la vertu.
+- Lettre 80 : Futilité des spectacles. Certains grands comparés à des comédiens.
+- Lettre 81 : Des bienfaits, de l’ingratitude, de la reconnaissance.
+- Lettre 82 : Contre la mollesse. Subtilités des dialecticiens.
+- Lettre 83 : Dieu connaît toutes nos pensées. Exercices et régime de Sénèque. Sophisme de Zénon sur l’ivresse.
+- Lettre 84 : La lecture. Comment elle sert à la composition. Les abeilles.
+- Lettre 85 : Que le sage s’interdise même les passions les plus modérées.
+- Lettre 86 : Maison de campagne et bains de Scipion l’Africain. Bains modernes. Plantation des oliviers.
+- Lettre 87 : Frugalité de Sénèque. Du luxe. Les richesses sont-elles un bien ?
+- Lettre 88 : Des arts libéraux.
+- Lettre 89 : Division de la philosophie. Du luxe et de l’avarice.
+- Lettre 90 : Éloge de la philosophie. Les premiers hommes. La philosophie n’a pas inventé les arts mécaniques.
+- Lettre 91 : Sur l’incendie de Lyon, l’instabilité des choses humaines et la mort.
+- Lettre 92 : Contre les épicuriens. Le souverain bien n’est pas dans la volupté.
+- Lettre 93 : Sur la mort de Métronax. Mesurer la vie sur l’emploi qu’on en fait, non sur sa durée.
+- Lettre 94 : De l’utilité des préceptes. De l’ambition, de ses angoisses.
+- Lettre 95 : Insuffisance des préceptes philosophiques. Il faut encore des principes généraux. Sur l’intempérance.
+- Lettre 96 : Adhérer à la volonté de Dieu. La vie est une guerre.
+- Lettre 97 : Du procès de Clodius. Force de la conscience.
+- Lettre 98 : Ne point s'attacher aux biens extérieurs. L'âme, plus puissante que la Fortune, se fait une vie heureuse ou misérable.
+- Lettre 99 : Sur la mort du fils de Marullus. Divers motifs de consolation.
+- Lettre 100 : Jugement sur les écrits du philosophe Fabianus.
+- Lettre 101 : Sur la mort de Sénécio. Vanité des longs projets. Ignoble souhait de Mécène.
+- Lettre 102 : Sur l’immortalité de l’âme. Que l’illustration après la mort est un bien.
+- Lettre 103 : Comment l'homme doit se méfier de l'homme. Ne point rompre avec les usages reçus.
+- Lettre 104 : Une indisposition de Sénèque. Tendresse de sa femme pour lui. Les voyages ne guérissent point les maux de l’âme. Vivre avec les grands hommes de l’antiquité.
+- Lettre 105 : Ce qui fait la sécurité de la vie. Des mauvaises consciences.
+- Lettre 106 : Si le bien est corps. Fuir les subtilités.
+- Lettre 107 : Se préparer à toutes les disgrâces. Suivre sans murmurer les ordres de Dieu.
+- Lettre 108 : Comment il faut écouter les philosophes. Attalus, Sotion, Pythagore. Tout rapporter à la vie pratique.
+- Lettre 109 : Si le sage est utile au sage, et comment.
+- Lettre 110 : Vœux et craintes chimériques de l’homme.
+- Lettre 111 : Le sophiste. Le véritable philosophe.
+- Lettre 112 : Difficulté de réformer les mauvaises habitudes.
+- Lettre 113 : Si les vertus sont des êtres animés : absurdes questions. Suivre la vertu sans espoir de récompense.
+- Lettre 114 : Que la corruption du langage vient de celle des mœurs. Mécène écrivain. Salluste.
+- Lettre 115 : Que le discours est le miroir de l’âme. Beauté de la vertu. Sur l’avarice.
+- Lettre 116 : Qu’il faut bannir entièrement les passions.
+- Lettre 117 : Quelle différence les stoïciens mettaient entre la sagesse et être sage. Du suicide.
+- Lettre 118 : Des élections à Rome. Du bien et de l’honnête.
+- Lettre 119 : Qu’on est riche quand on commande à ses désirs.
+- Lettre 120 : Comment nous est venue la notion du bon et de l’honnête. L’homme est rarement semblable à lui-même.
+- Lettre 121 : Que tout animal a la conscience de sa constitution.
+- Lettre 122 : Contre ceux qui font de la nuit le jour. Le poëte Montanus.
+- Lettre 123 : Mœurs frugales de Sénèque. Fuir les apologistes de la volupté.
+- Lettre 124 : Que le souverain bien se perçoit non par les sens, mais par l’entendement.

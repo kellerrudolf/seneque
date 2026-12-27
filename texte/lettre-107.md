@@ -1,0 +1,27 @@
+# Sénèque, Lettres à Lucilius — Lettre 107
+
+Sujet : Se préparer à toutes les disgrâces. Suivre sans murmurer les ordres de Dieu.
+
+Traduction Joseph Baillard (Hachette, 1914), texte de Wikisource, domaine public. Référence : (Lettre 107).
+
+**Lettre 107.** Qu’est devenue ta rare prudence ? Et cette sagacité qui appréciait si bien les choses ? Où est ton grand courage ? Une bagatelle te désole ! Tes esclaves, te voyant si affairé, ont cru le moment bon pour s’enfuir. Prends que c’étaient de faux amis, (et en vérité laissons-leur le nom d’amis que leur donne ce bon Épicure) ; pour qu’ils ne compromettent pas plus scandaleusement tous tes intérêts, passe-toi de gens qui mettaient ta surveillance aux abois, et faisaient de toi un maître aussi fâcheux que ses valets. Rien en cela d’étrange, rien d’inattendu. S’en émouvoir est aussi ridicule que de se plaindre d’être éclaboussé en pleine rue ou crotté dans la boue. Tu es sujet, dans la vie, aux mêmes accidents qu’en un bain public, dans une foule, en voyage, les uns prémédités, les autres fortuits. Ce n’est pas une affaire de plaisir que la vie. Engagé dans une longue carrière, il faut que l’homme trébuche, et chancelle, et tombe, et s’épuise et s’écrie : « Ô mort ! » c’est-à-dire qu’il mente. Ici tu laisseras en chemin un compagnon, là tu enterreras l’autre, un troisième te menacera. Voilà par quels encombres il te faut parcourir cette route hérissée d’écueils. « Un ami vouloir ma mort ! » Prépare ton âme à tout cela : tu es venu, sache-le bien, où éclate la foudre ; tu es venu sur des bords
+
+**Lettre 107.** Qu’habitent les chagrins et les remords vengeurs,
+
+**Lettre 107.** Et la triste vieillesse et les pâles douleurs.
+
+**Lettre 107.** C’est dans cette compagnie que la vie doit s’achever. Éviter tant d’ennemis, tu ne le peux ; les braver est possible, et on les brave quand on y a songé souvent et tout prévu d’avance. On affronte plus hardiment le péril contre lequel on s’est longuement aguerri ; et les plus dures atteintes, dès qu’on s’y attend, s’amortissent, comme les plus légères effrayent, si elles sont imprévues. Tâchons que rien ne le soit pour nous ; et comme tout mal dans sa nouveauté pèse davantage, tu devras à une méditation continuelle de n’être neuf pour aucun.
+
+**Lettre 107.** « Mes esclaves m’ont abandonné ! » D’autres ont pillé leur maître, l’ont calomnié, massacré, trahi, foulé aux pieds, empoisonné, poursuivi criminellement. Tout ce que tu dirais de pire est arrivé mille fois. Et puis, quelle multitude et quelle variété de traits nous menacent ! Les uns déjà nous ont percés ; on brandit les autres : en ce moment même ils arrivent ; beaucoup, qui vont frapper autrui, nous effleurent. Ne soyons surpris d’aucune des épreuves pour lesquelles nous sommes nés : nul n’a droit de s’en plaindre, elles sont communes à tous. Je dis à tous, car celui même qui y échappe pouvait les subir ; or la loi juste est celle non point qui a son effet sur tous, mais qui est faite pour tous. Imposons à notre âme la résignation, et payons sans gémir les tributs d’un être mortel. L’hiver amène les frimas, souffrons son âpreté ; l’été revient avec ses chaleurs, endurons-les ; une température malsaine attaque notre santé, sachons être malades. Tantôt une bête sauvage se jettera sur nous, ou un homme plus féroce que toute bête sauvage. L’onde nous ravira ceci, la flamme cela. C’est la constitution des choses : la changer nous est impossible ; ce que nous pouvons, c’est de nous élever à cette hauteur d’âme, si digne de la vertu, qui souffre avec courage les coups du hasard et veut ce que veut la nature. Or la nature, comme tu vois, gouverne ce monde par le changement. Aux nuages succède la sérénité ; les mers se soulèvent après le calme ; les vents soufflent alternativement ; le jour remplace la nuit ; une partie du ciel s’élève sur nos têtes, l’autre plonge sous nos pieds : c’est par les contraires que la permanence des choses se maintient. Voilà sur quelle loi il faut nous régler : suivons-la, obéissons-lui : quoi qu’il arrive, pensons que cela devait arriver, et renonçons à quereller la nature.
+
+**Lettre 107.** Le mieux est de souffrir, quand le remède est impossible ; contre le divin auteur de tout événement n’essayons nulle plainte et marchons dans ses voies. Mauvais soldat est l’homme qui suit son général à contre-cœur. Recevons avec dévouement et avec joie ses commandements ; ne troublons point, lâches déserteurs, la marche de cette belle création où tout ce que nous souffrons est partie nécessaire. Disons à Jupiter, qui tient le gouvernail et dirige le grand tout, ce que lui dit le stoïcien Cléanthe en vers éloquents que l’exemple de l’éloquent Cicéron me permet de traduire en notre langue. S’ils te plaisent, tu m’en sauras gré ; sinon, songe à Cicéron dont je n’ai fait que suivre l’exemple.
+
+**Lettre 107.** Roi des champs étoilés, ô père, sois mon guide :
+
+**Lettre 107.** Où tu veux, sans tarder et d’un pas intrépide
+Je te suis. C’est la loi, que j’en murmure ou non ;
+Et le destin s’impose au méchant comme au bon :
+
+**Lettre 107.** Je cède, il me conduit ; je résiste, il m’entraîne.
+
+**Lettre 107.** Ainsi doit-on vivre et parler. Que le destin nous trouve prêts et déterminés. Il n’est d’âme grande que celle qui s’abandonne à Dieu : c’est aux âmes étroites et dégénérées à tenter la lutte, à calomnier l’ordre de l’univers, à vouloir réformer la Providence, plutôt qu’elles-mêmes.
