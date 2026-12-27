@@ -17,7 +17,7 @@ Un extrait de sa réponse, copié tel quel :
 Il faut Claude Code et Git. Dans un terminal :
 
 ```
-git clone https://github.com/rudolfkeller81-cloud/seneque "$HOME/.claude/skills/seneque"
+git clone https://github.com/kellerrudolf/seneque "$HOME/.claude/skills/seneque"
 ```
 
 Les textes de Sénèque sont téléchargés en même temps (environ 3 Mo) : rien d'autre à récupérer.
